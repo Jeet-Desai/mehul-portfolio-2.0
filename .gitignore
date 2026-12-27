@@ -29,3 +29,7 @@ pnpm-debug.log*
 
 # scratch screenshots captured at repo root during dev/testing
 /*.png
+
+# Local working notes
+/CLAUDE.md
+/HANDOFF.md
